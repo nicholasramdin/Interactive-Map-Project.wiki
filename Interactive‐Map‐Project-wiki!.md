@@ -1,7 +1,7 @@
-Project lead : Dr. David B. Smith
+**Project lead :** Dr. David B. Smith
 
 
-Intern: Nicholas Ramdin
+**Intern:** Nicholas Ramdin
 
 
 
