@@ -29,6 +29,7 @@ UI/UX interface integrated with map projection using the same system that collec
 
 **Primary Actor: **
 Open to public users. Users initiate system by placing their “pins” on map projection display either physically or remotely. 
+
 **Stakeholders: **
 To be displayed at CUNY Anti-Hate/Discrimination event in May 24’ 
 DNA Learning Center Cold Spring Harbor or similar entities could make use of this system/application to help with filtering, sorting, tracking movement and immigration of people stemming from DNA sampling and testing. 
