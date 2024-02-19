@@ -274,7 +274,7 @@ for contour in contours:
     # Save the extracted paper as a separate image
     cv2.imwrite(r'C:\Users\nicho\OneDrive\Desktop\InteractiveMapProject\extracted_paper.jpg', paper_roi)
 
-# Display the images for visualization (optional)
+# Display the images for visualization 
 cv2.imshow('Resized Blank Wall', resized_blank_wall)
 cv2.imshow('Resized Wall with Paper', resized_wall_with_paper)
 cv2.imshow('Difference Image', difference)
