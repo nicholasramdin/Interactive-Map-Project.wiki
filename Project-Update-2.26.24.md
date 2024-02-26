@@ -1,3 +1,6 @@
+**- How does OpenCV acquire images from external camera?**
+**- connnection,calls,functions etc.**
+
 In OpenCV, we can acquire images from an external camera using the cv2.VideoCapture class. The basic steps involve initializing a VideoCapture object, opening a connection to the camera, and continuously grabbing frames. For example:
 
 _____________________________________________________________________________________
