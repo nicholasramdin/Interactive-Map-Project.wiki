@@ -46,10 +46,10 @@ ________________________________________________________________________________
 
 captureAtinterval.py
 
--A directory named 'captured_frames' is created to store captured frames.
--The interval_seconds variable determines the time interval between captures.
--Frames are saved with incremental filenames (captured_frame1.jpg, captured_frame2.jpg, and so on) in the 'captured_frames' directory.
--Capture Interval here is set to 10 seconds.
+* -A directory named 'captured_frames' is created to store captured frames.
+* -The interval_seconds variable determines the time interval between captures.
+* -Frames are saved with incremental filenames (captured_frame1.jpg, captured_frame2.jpg, and so on) in the 'captured_frames' directory.
+* -Capture Interval here is set to 10 seconds.
 
 import cv2
 import os
@@ -108,9 +108,9 @@ ________________________________________________________________________________
 extractdiff.py
 
 
--captures frames at regular intervals
--computes the absolute difference between consecutive frames
--thresholds the difference to create a binary image, and saves the binary difference as a separate image.
+* -captures frames at regular intervals
+* -computes the absolute difference between consecutive frames
+* -thresholds the difference to create a binary image, and saves the binary difference as a separate image.
 
 import cv2
 import os
