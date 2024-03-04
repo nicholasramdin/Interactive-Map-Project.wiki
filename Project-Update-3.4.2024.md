@@ -195,9 +195,10 @@ ________________________________________________________________________________
 
 thresholdfix.py
 
-* -captures frames at regular intervals
-* -computes the absolute difference between consecutive frames
-* -thresholds the difference to create a binary image, and saves the binary difference as a separate image
+* -uses adaptive thresholding and morphological operations to enhance the extraction of the actual object and reduce the impact of shadows or lighting variations 
+
+* -need to further adjust parameters and experiment with different techniques to improve the results based on specific environment and conditions.
+
 
 import cv2
 import os
