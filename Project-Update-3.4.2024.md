@@ -1,7 +1,7 @@
--initializes default camera
--display frame as Camera Feed
--'s' key captures frame and saves frame as .jpg
--'q' key breaks loop
+* -initializes default camera
+* -display frame as Camera Feed
+* -'s' key captures frame and saves frame as .jpg
+* -'q' key breaks loop
 
 webcamtest.py
 
