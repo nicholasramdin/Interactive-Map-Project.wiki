@@ -181,3 +181,10 @@ while True:
 # Release the VideoCapture and close any open windows
 cap.release()
 cv2.destroyAllWindows()
+
+
+![Screenshot 2024-03-03 223411](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/8f6f1763-444d-4e9e-9fe2-1f559ef1cc25)
+
+![Screenshot 2024-03-03 223450](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/b130fe75-ac94-44fc-b656-1ee5379c3452)
+
+![Screenshot 2024-03-03 223522](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/bc2ae623-f20c-42af-8c84-212327747078)
