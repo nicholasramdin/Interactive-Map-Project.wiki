@@ -2,8 +2,6 @@ To identify the boundary of the difference areas between two images and create a
 
 
 ![histogramAlphaMask](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/369d766f-fd96-4fa0-81eb-ca89d76e88b8)
-
-
 ![histogramAlphaMask2](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/c25c76db-8f15-4512-bd9f-0a06ce49f675)
 
 
