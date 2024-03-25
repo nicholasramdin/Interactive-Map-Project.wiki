@@ -7,3 +7,5 @@ To identify the boundary of the difference areas between two images and create a
 
 
 This script captures frames from the camera at regular intervals, performs histogram equalization on each frame, and then computes the alpha map between consecutive frames. The alpha map indicates the boundary of the difference areas between the frames. Finally, it saves the alpha map as a separate image.
+
+
