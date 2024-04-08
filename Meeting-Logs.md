@@ -10,6 +10,17 @@ Research and begin to program and test in OpenCV using Python the ability to ext
 
 Thoroughly broke down the general overview for the project's programming and development as well as identified the early stages of modularity that we will be working on in order to achieve the capabilities needed of the program we are building. Began programming and testing using Python in OpenCV with image reading, identification of image differentiation and extraction of differentiation.
 
+Further researched required on how to deal with the threshold difference when the color values are the same.
+
+Theorized that instead of ending with an images that is greyscale end up with an image that is binary (either white or black) / (absolute or binary diff). 
+
+Research on how to de-noise captured frames.
+
+Research connection, calls and functions between OpenCV and external camera captures.
+
 ### 2024.02.26
 
 Thoroughly researched and documented connection, calls and functions regarding how OpenCV acquires images from external camera. Programmed script using the cv2.VideoCapture class initializing a VideoCapture object which opens a connection to the camera and continuously grabs frames. 
+
+### 2024.03.04
+
