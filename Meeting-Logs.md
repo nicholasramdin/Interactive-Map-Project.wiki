@@ -50,3 +50,7 @@ Split into RGB into 3/ take r/g/b and convert to greyscale.
 https://www.analyticsvidhya.com/blog/2021/05/image-processing-using-opencv-with-practical-examples/
 
 ### 2024.04.01
+
+Program and test further with identifying the boundary of the difference areas. Theorizing a similar process with the way the alpha map is created.
+
+Possible solution or alternative can be an AI to identify the boundary. Post processing editing done in photoshop can be another alternative. 
