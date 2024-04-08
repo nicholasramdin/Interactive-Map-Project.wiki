@@ -1,0 +1,15 @@
+### 2024.01.29
+
+Reviewed research and deliverables on scope conceptualization of the project which included Use Case, video mapping libraries, video capturing technology, existing programs and software similar to what we are trying to accomplish as well as what environments and software we can use to build the project. 
+
+### 2024.02.07
+
+Research and begin to program and test in OpenCV using Python the ability to extract images and image differentiation. Reviewed pseudo code deliverables and modified code to continue on with testing.
+
+### 2024.02.19
+
+Thoroughly broke down the general overview for the project's programming and development as well as identified the early stages of modularity that we will be working on in order to achieve the capabilities needed of the program we are building. Began programming and testing using Python in OpenCV with image reading, identification of image differentiation and extraction of differentiation.
+
+### 2024.02.26
+
+Thoroughly researched and documented connection, calls and functions regarding how OpenCV acquires images from external camera. Programmed script using the cv2.VideoCapture class initializing a VideoCapture object which opens a connection to the camera and continuously grabs frames. 
