@@ -27,7 +27,11 @@ Thoroughly researched and documented connection, calls and functions regarding h
 Discussed the potential application to use a blur effect to remove speckles from extracted image differential frames.
 Test with re-alpha of the image difference.
 Investigate other methods to de-speckle.
+
 https://stackoverflow.com/questions/30369031/remove-spurious-small-islands-of-noise-in-an-image-python-opencv
+
 Review de-noise OpenCV documentation
 Principle of de-noise/de-speckling imagery
 Apply alpha mask to second image.
+
+### 2024.03.04
