@@ -34,4 +34,6 @@ Review de-noise OpenCV documentation
 Principle of de-noise/de-speckling imagery
 Apply alpha mask to second image.
 
-### 2024.03.04
+### 2024.03.18
+
+Researched, programmed and tested capturing frames utilizing the histogram equalization technique in order to take the difference between two images while considering low contrast regions. Histogram equalization enhances the contrast of images by redistributing the intensity values of pixels.
