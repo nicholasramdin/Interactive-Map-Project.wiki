@@ -37,3 +37,15 @@ Apply alpha mask to second image.
 ### 2024.03.18
 
 Researched, programmed and tested capturing frames utilizing the histogram equalization technique in order to take the difference between two images while considering low contrast regions. Histogram equalization enhances the contrast of images by redistributing the intensity values of pixels.
+
+### 2024.03.25
+
+Working from the previous iteration of utilizing the histogram equalization technique, the script was updated to help working with the ability to identify the boundary of the difference areas between the two images and created an alpha map using image differencing techniques and contour detection in OpenCV. 
+
+Test working with more contrast. 
+Try using different colored paper when testing.
+Program and test taking the first image take second image then do diff on boolean (low contrast)
+Split into RGB into 3/ take r/g/b and convert to greyscale. 
+
+https://www.analyticsvidhya.com/blog/2021/05/image-processing-using-opencv-with-practical-examples/
+
