@@ -8,6 +8,9 @@ Compute Difference: After capturing two frames, the program computes the absolut
 Thresholding: Apply a threshold to clearly delineate the significant changes.
 Save Image: The difference image, which highlights changes, is saved as a separate file.
 
+<img width="548" alt="Screen Shot 2024-04-25 at 1 21 24 PM" src="https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/3352ce5d-0023-471e-8e72-d7f31ce4cb3a">
+
+
 
 In prototype testing this was what the program was capturing first, a projected map onto a wall surface.
 
