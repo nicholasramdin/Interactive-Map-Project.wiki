@@ -28,3 +28,24 @@ End result difference image
 
 ![difference_image](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/c2a80b49-1380-4421-b0a8-aaef0df9a62d)
 
+
+
+________________________________________________________________________________________________________________________________________
+
+
+
+Using Contours 
+
+Here we use contours in OpenCV to identify and isolate the boundaries of shapes within the difference image:
+
+<img width="1792" alt="Screen Shot 2024-04-25 at 5 07 00 PM" src="https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/6c20d05c-f5a9-44b5-9908-bf76d6f6b876">
+
+Detect Contours: After thresholding, use the cv2.findContours function to detect all contours in the thresholded image.
+Filter Contours: Optionally, filter out small contours based on area or other criteria to avoid noise.
+Draw or Fill Contours: Use cv2.drawContours to outline the detected contours or fill them to remove internal noise like shadows or marks.
+
+Find Contours: The cv2.findContours function detects all the contours in the binary image. The RETR_EXTERNAL flag retrieves only the extreme outer contours. 
+Draw/Fill Contours: We use cv2.drawContours with a thickness of cv2.FILLED to fill the detected contours completely with white, removing any shadows or imperfections within those contours. 
+Visualize Contours: Optionally, another image (contour_img) is created to visualize the green contours on the paper for better understanding and debugging.
+
+<img width="1792" alt="Screen Shot 2024-04-25 at 5 07 00 PM" src="https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/5831e939-c5f1-4a7a-9d20-55a97ccef7da">
