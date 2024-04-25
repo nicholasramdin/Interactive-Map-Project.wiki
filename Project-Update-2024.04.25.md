@@ -38,7 +38,7 @@ Using Contours
 
 Here we use contours in OpenCV to identify and isolate the boundaries of shapes within the difference image:
 
-Screen Shot 2024-04-25 at 5.26.28 PM
+<img width="522" alt="Screen Shot 2024-04-25 at 5 26 28 PM" src="https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/1f088cb8-5bc4-4311-9905-55ed0f88382c">
 
 Detect Contours: After thresholding, use the cv2.findContours function to detect all contours in the thresholded image.
 Filter Contours: Optionally, filter out small contours based on area or other criteria to avoid noise.
