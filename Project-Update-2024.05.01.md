@@ -19,6 +19,10 @@ Then users can interact and place "pins" on the projected map:
 
 ![workflow1](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/1495300b-51e2-4db2-a1bd-58ce9d15f846)
 
+After, the projected map is removed and the program captures the blank surface containing all of the user's "pins":
+
+![Workflow5](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/5a02ab9f-435d-482c-8ed6-053d3bf17564)
+
 
 Resulting Alpha Mask:
 
