@@ -22,4 +22,4 @@ Then users can interact and place "pins" on the projected map:
 
 Resulting Alpha Mask:
 
-![alpha_mask](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/49deecda-9774-42e7-9599-f73dee908c99)
+![layer02](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/464852b0-2375-45d2-8f3a-c9011c38a369)
