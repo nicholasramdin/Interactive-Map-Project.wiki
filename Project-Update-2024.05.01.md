@@ -17,7 +17,8 @@ First the program captures an image of the initial blank surface:
 
 Then users can interact and place "pins" on the projected map:
 
-![workflow1](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/1495300b-51e2-4db2-a1bd-58ce9d15f846)
+![Workflow6](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/4a10094c-91ec-4641-b92c-f53a2cf9e5b4)
+
 
 After, the projected map is removed and the program captures the blank surface containing all of the user's "pins":
 
