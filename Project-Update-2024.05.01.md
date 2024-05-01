@@ -30,4 +30,5 @@ Using QLab, the world map is then projected and the saved alpha mask image is cu
 <img width="897" alt="QLabTest" src="https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/a047b80a-521f-447d-8dc4-5ce84d2788b9">
 
 
+![QLabOverlay](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/4ea17f8d-f2b4-44a0-94eb-3120d87bce95)
 
