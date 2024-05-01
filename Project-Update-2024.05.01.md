@@ -10,6 +10,16 @@ Script:
 
 <img width="341" alt="0501Updatescript" src="https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/1383c4fd-c209-4088-8935-06fdfc072230">
 
+
+First the program captures an image of the initial blank surface:
+
+![workflow2](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/f3c0d503-0f9c-4e9f-8fd2-4e1025367d0a)
+
+Then users can interact and place "pins" on the projected map:
+
+![workflow1](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/1495300b-51e2-4db2-a1bd-58ce9d15f846)
+
+
 Resulting Alpha Mask:
 
 ![alpha_mask](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/49deecda-9774-42e7-9599-f73dee908c99)
