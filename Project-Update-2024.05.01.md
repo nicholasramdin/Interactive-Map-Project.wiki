@@ -23,3 +23,11 @@ Then users can interact and place "pins" on the projected map:
 Resulting Alpha Mask:
 
 ![layer02](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/464852b0-2375-45d2-8f3a-c9011c38a369)
+
+
+Using QLab, the world map is then projected and the saved alpha mask image is cue'd up and projected as a layer over the projected world map:
+
+<img width="897" alt="QLabTest" src="https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/a047b80a-521f-447d-8dc4-5ce84d2788b9">
+
+
+
