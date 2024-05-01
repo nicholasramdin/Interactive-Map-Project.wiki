@@ -11,6 +11,7 @@ Script:
 <img width="341" alt="0501Updatescript" src="https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/1383c4fd-c209-4088-8935-06fdfc072230">
 
 
+
 Resulting Alpha Mask:
 
 ![alpha_mask](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/49deecda-9774-42e7-9599-f73dee908c99)
