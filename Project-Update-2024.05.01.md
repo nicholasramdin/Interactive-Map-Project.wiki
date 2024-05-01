@@ -6,12 +6,12 @@ generate_unique_filename Function: This function generates a unique filename by 
 
 File Saving: In the process_and_save_frames function, the unique filenames for the difference image and alpha mask are generated before saving them.
 
-Script:
+**Script:**
 
 <img width="341" alt="0501Updatescript" src="https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/1383c4fd-c209-4088-8935-06fdfc072230">
 
 
-First the program captures an image of the initial blank surface:
+**First the program captures an image of the initial blank surface:**
 
 ![workflow2](https://github.com/nicholasramdin/Interactive-Map-Project/assets/31458944/f3c0d503-0f9c-4e9f-8fd2-4e1025367d0a)
 
